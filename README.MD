@@ -4,11 +4,12 @@ Python CLI tool that checks password strength. Built step by step while learning
 
 ## How to run
 
-python3 senhas.py
+python3 passwords.py
 
 ## Example
 
 Digite sua senha: abc12345
+
 Sua senha possui 8 caracteres. Aceita!
 
 ## Roadmap
